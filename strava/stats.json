@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-11T23:46:38.078Z",
+  "fetched_at": "2026-12-12T22:31:32.844Z",
   "ytd_run": {
-    "distance_m": 568167.1,
-    "moving_time_s": 311591,
-    "elevation_gain_m": 8860.2
+    "distance_m": 574789.1,
+    "moving_time_s": 316231,
+    "elevation_gain_m": 8909.2
   },
   "ytd_ride": {
     "distance_m": 2137809.7000000007,
@@ -16,9 +16,9 @@
     "elevation_gain_m": 97
   },
   "all_run": {
-    "distance_m": 4263735.099999997,
-    "moving_time_s": 1808093,
-    "elevation_gain_m": 51398.30000000003
+    "distance_m": 4270357.099999997,
+    "moving_time_s": 1812733,
+    "elevation_gain_m": 51447.30000000003
   },
   "all_ride": {
     "distance_m": 12481441.000000002,
