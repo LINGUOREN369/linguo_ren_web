@@ -146,8 +146,8 @@ export default function NescacPostseasonPolicy() {
                 administrators, and many other stakeholders. Despite the potential negative impacts the postseason
                 competition would bring to NESCAC schools, due to internal pressure from students and coaches as well as
                 external pressure from competitive peer institutions, the NESCAC presidents voted to lift the postseason
-                ban in 1993. This paper explores the intricate interplay among multiple stakeholders as higher education
-                undergoes changes.
+                ban in 1993. This paper argues that the presidents lifted the ban because pressure for fairness and
+                national visibility came to outweigh their fear of an athletic arms race.
               </p>
             </div>
           </section>
@@ -287,9 +287,9 @@ export default function NescacPostseasonPolicy() {
                 were essentially destroying the rule by continuous exemption" (Velez 1997:35). As the primary decision
                 makers at Williams College, both President Sawyer and President Payne were central figures in gathering
                 substantial and important feedback. They both gauged the negative impact of postseason competitions on the
-                school, especially its erosion on NESCAC's commitment to protect and centralize academic priorities. Their
-                concerns resonated among NESCAC presidents and reaffirmed their decision to maintain the prohibition on
-                postseason participation. Furthermore, since there is a fixed annual running budget, increasing the
+                school, especially its erosion on NESCAC's commitment to protect and centralize academic priorities. President
+                Sawyer's early warning reflected why the presidents kept the ban, and President Payne's experience showed
+                that some of those fears came true after it was lifted. Furthermore, since there is a fixed annual running budget, increasing the
                 athletic budget means spending less budget on academics including research, paychecks, and facilities, which
                 runs counter to the principle "academic comes first." This would lead to more tension between the
                 administrators and the faculty members at the college.
@@ -304,7 +304,7 @@ export default function NescacPostseasonPolicy() {
                 NESCAC school that was proud of its rigorous academics.
               </p>
               <p>
-                When the postseason was allowed, schools such as Trinity College "allotted severity-one spots to athletics
+                When the postseason was allowed, schools such as Trinity College "allotted seventy-one spots to athletics
                 prospects who would otherwise not be able to gain admission" (Covell 2022:164). What's more, NESCAC has a
                 strict scholarship policy that "financial aid to students shall be determined solely on the basis of need as
                 computed by the College Scholarship Service and controlled by the Financial Aid Officer" (Athletic
@@ -464,7 +464,7 @@ export default function NescacPostseasonPolicy() {
                 The transition to the postseason for NESCAC schools was a significant deal. This change might break the
                 founding principle of NESCAC that ensured the priority of academics and avoided athletics arms race, which
                 would lead to admitting academically unqualified students and potentially harming the reputation of the
-                schools and discourage philosophist from donating to the schools because they would not receive the
+                schools and discourage philanthropists from donating to the schools because they would not receive the
                 exchange of the social status. Current donors might withdraw support if they felt their contributions were
                 being allocated to academically unqualified athletes.
               </p>
@@ -477,7 +477,7 @@ export default function NescacPostseasonPolicy() {
                 potential applicants, which brought down the admission rate and increased the selectivity for all schools in
                 the conference. The name recognition and high selectivity drove wealthy people to donate, and the money was
                 put to good use to improve the facilities, hire faculties, and provide generous financial aid to attract
-                high-archiving students from all socio-economic backgrounds. This is the reason underlying the transition
+                high-achieving students from all socio-economic backgrounds. This is the reason underlying the transition
                 to the postseason, and the positive cycle caused by the transition eventually led to the highly selective,
                 wealthy NESCAC schools we know nowadays.
               </p>
